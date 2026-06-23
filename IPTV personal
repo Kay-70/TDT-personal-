@@ -1,0 +1,19 @@
+#EXTM3U url-tvg="https://www.tdtchannels.com/epg/guide.xml"
+
+#EXTINF:-1 tvg-id="La1.es" tvg-name="La 1" group-title="Generalistas", La 1
+https://www.tdtchannels.com/stream/la1.m3u8
+
+#EXTINF:-1 tvg-id="La2.es" tvg-name="La 2" group-title="Generalistas", La 2
+https://www.tdtchannels.com/stream/la2.m3u8
+
+#EXTINF:-1 tvg-id="Antena3.es" tvg-name="Antena 3" group-title="Generalistas", Antena 3
+https://www.tdtchannels.com/stream/antena3.m3u8
+
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-name="Cuatro" group-title="Generalistas", Cuatro
+https://www.tdtchannels.com/stream/cuatro.m3u8
+
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-name="Telecinco" group-title="Generalistas", Telecinco
+https://www.tdtchannels.com/stream/telecinco.m3u8
+
+#EXTINF:-1 tvg-id="LaSexta.es" tvg-name="La Sexta" group-title="Generalistas", La Sexta
+https://www.tdtchannels.com/stream/lasexta.m3u8
